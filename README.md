@@ -79,7 +79,7 @@ The complete implementation comprises the following four repositories:
 * **[Frontend Application](https://github.com/dj6833/university-frontend)** - React, TypeScript, Refine
 * **[Backend Services - Primary](https://github.com/dj6833/university-backend)** - Node.js, Express, Database Migrations
 * **[Backend Services - Analysis](https://github.com/dj6833/university-backend-analysis-services)** - Python, FastAPI
-* **[Backend Services - Core](https://github.com/dj6833/university-backend-analysis-services)** - C# .NET 10, Azure Functions, RabbitMQ, Cloudflare R2
+* **[Backend Services - Core](https://github.com/dj6833/university-backend-core-services)** - C# .NET 10, Azure Functions, RabbitMQ, Cloudflare R2
 
 ---
 
